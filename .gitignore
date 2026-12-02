@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.tar.gz
+*.bak
+*~
+plasma-style-backup-*/
+window-decorations/*-backup-*/
+plymouth/original/

@@ -1,0 +1,16 @@
+{
+  "KPlugin": {
+    "Id": "org.cachyos.premium.launcher",
+    "Name": "CachyOS Premium Launcher",
+    "Description": "Menu Midnight Violet Glass",
+    "Icon": "start-here-kde",
+    "Category": "Application Launchers",
+    "Version": "0.4.0",
+    "License": "GPL-2.0-or-later"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": [
+    "org.kde.plasma.launchermenu"
+  ]
+}

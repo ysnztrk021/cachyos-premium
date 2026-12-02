@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Id": "org.cachyos.premium.clock",
+    "Name": "CachyOS Premium Clock",
+    "Description": "Horloge et calendrier Premium",
+    "Icon": "preferences-system-time",
+    "Version": "2.0",
+    "License": "GPL-3.0-or-later",
+    "Category": "Date and Time"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,21 @@
+
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kde-artists@kde.org",
+                "Name": "KDE Visual Design Group"
+            }
+        ],
+        "Category": "",
+        "Description": "Premium glass desktop experience based on Breeze",
+        "Description[fr]": "Interface premium avec effet de verre basée sur Breeze",
+        "EnabledByDefault": true,
+        "Id": "CachyOSPremium",
+        "License": "LGPL",
+        "Name": "CachyOS Premium",
+        "Version": "1.0.0",
+        "Website": "https://www.kde.org/"
+    },
+    "X-Plasma-API": "5.0"
+}

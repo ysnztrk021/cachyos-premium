@@ -1,0 +1,1 @@
+Preview only, version 1.1. Uses a separate shell ID org.cachyos.premium.lockpreview11. Native authentication unchanged. Run python3 prepare-preview.py, then /usr/lib/kscreenlocker_greet --testing --shell org.cachyos.premium.lockpreview11. Never use testing mode as a real lock.

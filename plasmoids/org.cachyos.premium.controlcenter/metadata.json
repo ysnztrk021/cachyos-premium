@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Id": "org.cachyos.premium.controlcenter",
+    "Name": "CachyOS Premium Control Center",
+    "Description": "Commandes rapides Midnight Glass",
+    "Icon": "preferences-system",
+    "Category": "System Information",
+    "Version": "0.5.3",
+    "License": "GPL-2.0-or-later"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

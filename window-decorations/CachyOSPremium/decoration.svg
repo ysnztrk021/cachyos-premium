@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="250" viewBox="0 0 130 250">
+  <g id="decoration-center" transform="translate(14 14)">
+    <rect width="40" height="40" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-top" transform="translate(14 0)">
+    <rect x="0" y="0" width="40" height="14" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-left" transform="translate(0 14)">
+    <rect width="14" height="40" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-right" transform="translate(54 14)">
+    <rect width="14" height="40" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-bottom" transform="translate(14 54)">
+    <rect x="0" y="0" width="40" height="14" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-topleft" transform="translate(0 0)">
+    <path d="M0 14Q0 0 14 0V14Z" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-topright" transform="translate(54 0)">
+    <path d="M0 0Q14 0 14 14H0Z" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-bottomleft" transform="translate(0 54)">
+    <rect width="14" height="14" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <g id="decoration-bottomright" transform="translate(54 54)">
+    <rect width="14" height="14" fill="#12192B" fill-opacity="0.80" />
+  </g>
+  <rect id="decoration-maximized-center" x="80" y="0" width="40" height="40" fill="#12192B" fill-opacity="0.80" />
+  <g id="decoration-inactive-center" transform="translate(14 104)">
+    <rect width="40" height="40" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-top" transform="translate(14 90)">
+    <rect x="0" y="0" width="40" height="14" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-left" transform="translate(0 104)">
+    <rect width="14" height="40" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-right" transform="translate(54 104)">
+    <rect width="14" height="40" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-bottom" transform="translate(14 144)">
+    <rect x="0" y="0" width="40" height="14" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-topleft" transform="translate(0 90)">
+    <path d="M0 14Q0 0 14 0V14Z" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-topright" transform="translate(54 90)">
+    <path d="M0 0Q14 0 14 14H0Z" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-bottomleft" transform="translate(0 144)">
+    <rect width="14" height="14" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <g id="decoration-inactive-bottomright" transform="translate(54 144)">
+    <rect width="14" height="14" fill="#101625" fill-opacity="0.86" />
+  </g>
+  <rect id="decoration-maximized-inactive-center" x="80" y="90" width="40" height="40" fill="#101625" fill-opacity="0.86" />
+  <g id="mask-center" transform="translate(14 14) translate(0 180)">
+    <rect width="40" height="40" fill="#ffffff" />
+  </g>
+  <g id="mask-top" transform="translate(14 0) translate(0 180)">
+    <rect x="0" y="0" width="40" height="14" fill="#ffffff" />
+  </g>
+  <g id="mask-left" transform="translate(0 14) translate(0 180)">
+    <rect width="14" height="40" fill="#ffffff" />
+  </g>
+  <g id="mask-right" transform="translate(54 14) translate(0 180)">
+    <rect width="14" height="40" fill="#ffffff" />
+  </g>
+  <g id="mask-bottom" transform="translate(14 54) translate(0 180)">
+    <rect x="0" y="0" width="40" height="14" fill="#ffffff" />
+  </g>
+  <g id="mask-topleft" transform="translate(0 0) translate(0 180)">
+    <path d="M0 14Q0 0 14 0V14Z" fill="#ffffff" />
+  </g>
+  <g id="mask-topright" transform="translate(54 0) translate(0 180)">
+    <path d="M0 0Q14 0 14 14H0Z" fill="#ffffff" />
+  </g>
+  <g id="mask-bottomleft" transform="translate(0 54) translate(0 180)">
+    <rect width="14" height="14" fill="#ffffff" />
+  </g>
+  <g id="mask-bottomright" transform="translate(54 54) translate(0 180)">
+    <rect width="14" height="14" fill="#ffffff" />
+  </g>
+</svg>

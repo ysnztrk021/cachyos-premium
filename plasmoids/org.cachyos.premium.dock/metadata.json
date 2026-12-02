@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Id": "org.cachyos.premium.dock",
+    "Name": "CachyOS Premium Dock",
+    "Description": "Dock anim\u00e9 pour Plasma 6",
+    "Icon": "preferences-system-windows",
+    "Version": "6.0",
+    "License": "GPL-3.0-or-later",
+    "Category": "Windows and Tasks"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
